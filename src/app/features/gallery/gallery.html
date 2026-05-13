@@ -1,7 +1,8 @@
 <ul>
     @for (image of images; track $index) {
-        <li>
+        <!-- <li>
             <img src="{{image.img}}" alt="{{image.name}}">
-        </li>
+        </li> -->
+        <app-image-item [image]="image"></app-image-item>
     }
 </ul>
